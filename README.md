@@ -1,4 +1,4 @@
-# Peng Lei Guitars
+# Peter Guitar
 
 Preview site for Peng Lei (彭磊), an independent maker of handmade steel-string acoustic guitars. The visitor chooses one language at a time. English is the default. The header control is labeled EN and CH. The choice is stored in `localStorage` (`plg-lang`) and applies on every page. A URL can set it with `?lang=en` or `?lang=ch`.
 
@@ -43,8 +43,8 @@ Hero
 
 Brand
 
-- Peng Lei Guitars
-- 制琴师 · 彭磊
+- Peter Guitar
+- Peter Guitar
 
 Navigation
 

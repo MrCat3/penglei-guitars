@@ -133,7 +133,7 @@ if (form instanceof HTMLFormElement) {
           '留言:',
           String(data.get('message') || '').trim(),
           '',
-          '— 这封信在彭磊吉他询价页的浏览器里生成。网站没有保存。',
+          '— 这封信在 Peter Guitar 询价页的浏览器里生成。网站没有保存。',
         ].join('\n')
       : [
           `Name: ${String(data.get('name') || '').trim()}`,
@@ -145,7 +145,7 @@ if (form instanceof HTMLFormElement) {
           'Message:',
           String(data.get('message') || '').trim(),
           '',
-          '— Prepared in the browser on the Peng Lei Guitars inquiry page. The site did not store this note.',
+          '— Prepared in the browser on the Peter Guitar inquiry page. The site did not store this note.',
         ].join('\n')
 
     const subject = ch
