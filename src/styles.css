@@ -222,8 +222,7 @@ html[data-lang="ch"] [data-lang="en"] { display: none !important; }
 
 .hero-zh,
 .zh-display,
-.zh-title,
-.zh-kicker {
+.zh-title {
   font-family: var(--serif-zh);
 }
 
@@ -335,19 +334,6 @@ h2, .zh-title {
 }
 
 .zh-title { font-family: var(--serif-zh); }
-
-.principles {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-  padding: 28px 0 8px;
-}
-
-.zh-kicker {
-  display: block;
-  font-size: 20px;
-  margin-bottom: 8px;
-}
 
 .model-icon {
   width: 52px;
@@ -528,7 +514,7 @@ textarea { min-height: 8rem; resize: vertical; }
 
 @media (max-width: 800px) {
   .brand-en { font-size: 30px; }
-  .principles, .model-grid, .inquire-layout { grid-template-columns: 1fr; }
+  .model-grid, .inquire-layout { grid-template-columns: 1fr; }
   .photo-grid { grid-template-columns: repeat(2, 1fr); }
   body::before { width: 46vw; opacity: 0.1; }
 }
