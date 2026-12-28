@@ -232,12 +232,6 @@ html[data-lang="ch"] [data-lang="en"] { display: none !important; }
   margin-top: 0;
 }
 
-.home-intro .placeholder-tag {
-  margin-top: 12px;
-  color: var(--muted);
-  font-size: 12px;
-}
-
 .cta-row {
   display: flex;
   justify-content: center;
@@ -309,16 +303,9 @@ html[data-lang="ch"] [data-lang="en"] { display: none !important; }
 
 .photo-cell.has-photo img {
   width: 100%;
-  height: calc(100% - 28px);
+  height: 100%;
   object-fit: contain;
   object-position: center;
-}
-
-.photo-cell.has-photo figcaption {
-  width: 100%;
-  padding: 5px 4px 6px;
-  background: #f7f1ea;
-  color: #5c4636;
 }
 
 .page-main { padding: 28px 0 48px; }

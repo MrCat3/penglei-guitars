@@ -113,3 +113,45 @@
 
 - 按桶型：`public/images/bodies/d/`
 - 按位置：`public/images/details/<位置>/`
+
+## 当前这套 OM 型
+
+属性：发图时未给出，各项空着。
+
+图片：
+
+| 编号 | 文件名 | 桶型 | 位置 |
+| --- | --- | --- | --- |
+| 01 | 01-om-back.jpg | OM | 背板 |
+| 02 | 02-om-front.jpg | OM | 正面全身 |
+| 03 | 03-om-side.jpg | OM | 侧板 |
+| 04 | 04-om-headstock.jpg | OM | 琴头 |
+| 05 | 05-om-top.jpg | OM | 面板 |
+| 06 | 06-om-front.jpg | OM | 正面全身 |
+| 07 | 07-om-headstock.jpg | OM | 琴头 |
+
+存放：
+
+- 按桶型：`public/images/bodies/om/`
+- 按位置：`public/images/details/<位置>/`
+
+## 当前这套 00 型
+
+属性：发图时未给出，各项空着。
+
+图片：
+
+| 编号 | 文件名 | 桶型 | 位置 |
+| --- | --- | --- | --- |
+| 01 | 01-00-front.jpg | 00 | 正面全身 |
+| 02 | 02-00-top.jpg | 00 | 面板 |
+| 03 | 03-00-side.jpg | 00 | 侧板 |
+| 04 | 04-00-headstock.jpg | 00 | 琴头 |
+| 05 | 05-00-back-upper.jpg | 00 | 背板上半部 |
+| 06 | 06-00-back.jpg | 00 | 背板 |
+| 07 | 07-00-front.jpg | 00 | 正面全身 |
+
+存放：
+
+- 按桶型：`public/images/bodies/00/`
+- 按位置：`public/images/details/<位置>/`

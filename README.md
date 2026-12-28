@@ -4,7 +4,7 @@ Preview site for Peng Lei (彭磊), an independent maker of handmade steel-strin
 
 Static site, built with Vite. There is no cart, no account, no dealer list, and no backend. The inquiry form only prepares a letter in the browser.
 
-The layout follows a centered logo, a navigation row, and a photo grid. The first D set is stored under `public/images/bodies/d/` and `public/images/details/`. Slots without a matching photograph still use placeholders. Labeling rules live in `docs/photo-labeling-rules.md`.
+The layout follows a centered logo, a navigation row, and a photo grid. Photographs are stored by body shape under `public/images/bodies/{om,d,00}/` and by position under `public/images/details/`. Labeling rules live in `docs/photo-labeling-rules.md`.
 
 ## Preview locally
 
@@ -79,4 +79,4 @@ The inquire form does not submit to a server. It builds a `mailto:` link and a c
 
 ## Photographs
 
-Homepage slots with a matching D photograph show that file. Remaining homepage slots, and the OM and 00 cards, stay placeholders until those photographs exist.
+The homepage grid shows a mixed set of OM, D, and 00 photographs. The Instruments cards show `02-om-front.jpg`, `02-d-front.jpg`, and `01-00-front.jpg`.
