@@ -1,6 +1,6 @@
 # Peng Lei Guitars
 
-Preview site for Peng Lei (彭磊), an independent maker of traditional American-style steel-string guitars. The visitor chooses one language at a time. English is the default. The header control is labeled EN and CH. The choice is stored in `localStorage` (`plg-lang`) and applies on every page. A URL can set it with `?lang=en` or `?lang=ch`.
+Preview site for Peng Lei (彭磊), an independent maker of handmade steel-string acoustic guitars. The visitor chooses one language at a time. English is the default. The header control is labeled EN and CH. The choice is stored in `localStorage` (`plg-lang`) and applies on every page. A URL can set it with `?lang=en` or `?lang=ch`.
 
 Static site, built with Vite. There is no cart, no account, no dealer list, and no backend. The inquiry form only prepares a letter in the browser.
 
@@ -38,7 +38,7 @@ npm run preview
 
 Hero
 
-- Traditional American-style guitars, handmade by Peng Lei
+- Steel-string acoustic guitars, handmade by Peng Lei
 - 传统美式风格，彭磊精工手作
 
 Brand
