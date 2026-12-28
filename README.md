@@ -4,7 +4,7 @@ Preview site for Peng Lei (彭磊), an independent maker of traditional American
 
 Static site, built with Vite. There is no cart, no account, no dealer list, and no backend. The inquiry form only prepares a letter in the browser.
 
-The hero guitar is a drawing. It is marked on the page as a placeholder for a photograph.
+The layout follows a centered logo, a navigation row, and a photo grid. The repository has no real guitar photographs, so the homepage grid and the instrument cards use temporary placeholders. Replace those with photographs of Peng Lei's instruments. Do not treat the placeholders as finished work.
 
 ## Preview locally
 

@@ -30,7 +30,7 @@
       rel="stylesheet"
     />
     <style>
-      body { margin: 0; background: #12100e; color: #f4efe8; }
+      body { margin: 0; background: #fff; color: #2c241c; }
       html[data-lang="en"] [data-lang="ch"],
       html[data-lang="ch"] [data-lang="en"] { display: none !important; }
     </style>
@@ -38,17 +38,18 @@
   <body>
     <a class="skip" href="#content"><span data-lang="en">Skip to content</span><span lang="zh-Hans" data-lang="ch">跳到正文</span></a>
     <header class="site-header">
-      <a class="brand" href="/">
-        <span class="brand-en" data-lang="en">Peng Lei Guitars</span>
-        <span class="brand-zh" lang="zh-Hans" data-lang="ch">制琴师 · 彭磊</span>
-      </a>
-      <div class="header-end">
-        <div class="lang-switch" role="group" aria-label="Language">
+      <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-switch-btn" data-set-lang="en" aria-pressed="true">EN</button>
           <span class="lang-switch-sep" aria-hidden="true">|</span>
           <button type="button" class="lang-switch-btn" data-set-lang="ch" aria-pressed="false">CH</button>
         </div>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <a class="brand" href="/">
+        <span class="brand-en" data-lang="en">Peng Lei Guitars</span>
+        <span class="brand-zh" lang="zh-Hans" data-lang="ch">制琴师 · 彭磊</span>
+      </a>
+    </header>
+    <div class="nav-bar">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only" data-open-en="Open menu" data-close-en="Close menu" data-open-ch="打开菜单" data-close-ch="关闭菜单">Open menu</span>
         <span class="nav-toggle-bars" aria-hidden="true"></span>
       </button>
@@ -59,8 +60,7 @@
         <a href="/about.html"><span class="en" data-lang="en">About</span> <span class="zh" lang="zh-Hans" data-lang="ch">关于</span></a>
         <a href="/inquire.html"><span class="en" data-lang="en">Inquire</span> <span class="zh" lang="zh-Hans" data-lang="ch">询价</span></a>
       </nav>
-      </div>
-    </header>
+    </div>
 
     <main id="content" class="page-main">
       <header class="page-head wrap">
@@ -79,7 +79,7 @@
         </div>
       </header>
 
-      <div class="wrap">
+      <div class="wrap model-grid">
         <article class="model" id="dreadnought">
           <svg class="model-icon" viewBox="0 0 80 120" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
             <path d="M34 4h12v26" />
@@ -94,6 +94,7 @@
               <p lang="zh-Hans" data-lang="ch">肩宽，下腹深。大型美式钢弦常见的性格：低频能撑住拨片，也能托住人声。</p>
             </div>
           </div>
+          <div class="model-photo"><span data-lang="en">Placeholder</span><span lang="zh-Hans" data-lang="ch">占位</span></div>
         </article>
 
         <article class="model" id="om">
@@ -110,6 +111,7 @@
               <p lang="zh-Hans" data-lang="ch">较小的 14 品接合箱体，各弦之间更清楚。指弹的人常常先问到这一形。</p>
             </div>
           </div>
+          <div class="model-photo"><span data-lang="en">Placeholder</span><span lang="zh-Hans" data-lang="ch">占位</span></div>
         </article>
 
         <article class="model" id="triple-o">
@@ -126,6 +128,7 @@
               <p lang="zh-Hans" data-lang="ch">尺寸与 OM 接近。若希望琴桥位置更暖、声音更贴身，可以做 12 品接合。</p>
             </div>
           </div>
+          <div class="model-photo"><span data-lang="en">Placeholder</span><span lang="zh-Hans" data-lang="ch">占位</span></div>
         </article>
 
         <article class="model" id="slope">
@@ -142,8 +145,11 @@
               <p lang="zh-Hans" data-lang="ch">肩从琴颈处斜下去，不是方肩。轮廓更早、更柔。你要的就是这个形制时才做。</p>
             </div>
           </div>
+          <div class="model-photo"><span data-lang="en">Placeholder</span><span lang="zh-Hans" data-lang="ch">占位</span></div>
         </article>
 
+      </div>
+      <div class="wrap">
         <p class="note" data-lang="en">Woods, bracing, scale length, nut width, and trim belong in the letter. They are agreed for one guitar, not chosen from a menu here.</p>
         <p class="note" lang="zh-Hans" data-lang="ch">木材、支撑、有效弦长、琴枕宽度和配饰写在信里谈。它们为一把琴商定，不在这里做菜单。</p>
 

@@ -30,7 +30,7 @@
       rel="stylesheet"
     />
     <style>
-      body { margin: 0; background: #12100e; color: #f4efe8; }
+      body { margin: 0; background: #fff; color: #2c241c; }
       html[data-lang="en"] [data-lang="ch"],
       html[data-lang="ch"] [data-lang="en"] { display: none !important; }
     </style>
@@ -38,17 +38,18 @@
   <body>
     <a class="skip" href="#content"><span data-lang="en">Skip to content</span><span lang="zh-Hans" data-lang="ch">跳到正文</span></a>
     <header class="site-header">
-      <a class="brand" href="/">
-        <span class="brand-en" data-lang="en">Peng Lei Guitars</span>
-        <span class="brand-zh" lang="zh-Hans" data-lang="ch">制琴师 · 彭磊</span>
-      </a>
-      <div class="header-end">
-        <div class="lang-switch" role="group" aria-label="Language">
+      <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-switch-btn" data-set-lang="en" aria-pressed="true">EN</button>
           <span class="lang-switch-sep" aria-hidden="true">|</span>
           <button type="button" class="lang-switch-btn" data-set-lang="ch" aria-pressed="false">CH</button>
         </div>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <a class="brand" href="/">
+        <span class="brand-en" data-lang="en">Peng Lei Guitars</span>
+        <span class="brand-zh" lang="zh-Hans" data-lang="ch">制琴师 · 彭磊</span>
+      </a>
+    </header>
+    <div class="nav-bar">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only" data-open-en="Open menu" data-close-en="Close menu" data-open-ch="打开菜单" data-close-ch="关闭菜单">Open menu</span>
         <span class="nav-toggle-bars" aria-hidden="true"></span>
       </button>
@@ -59,8 +60,7 @@
         <a href="/about.html" aria-current="page"><span class="en" data-lang="en">About</span> <span class="zh" lang="zh-Hans" data-lang="ch">关于</span></a>
         <a href="/inquire.html"><span class="en" data-lang="en">Inquire</span> <span class="zh" lang="zh-Hans" data-lang="ch">询价</span></a>
       </nav>
-      </div>
-    </header>
+    </div>
 
     <main id="content" class="page-main">
       <header class="page-head wrap">
