@@ -58,7 +58,7 @@ Footer
 
 - Independent luthier. Handmade in small numbers.
 - 独立制琴。小批量手工。
-- inquire@pengleiguitars.com
+- yuchsh1988@163.com
 
 Available
 
@@ -73,7 +73,7 @@ Buttons on the homepage
 
 ## Contact address
 
-`inquire@pengleiguitars.com` is the address printed in the supplied homepage comp. Confirm that the inbox is real before anyone relies on it.
+`yuchsh1988@163.com` is the contact address shown on the site.
 
 The inquire form does not submit to a server. It builds a `mailto:` link and a copyable letter. If the letter is very long, the mailto link omits the body so the address still opens.
 

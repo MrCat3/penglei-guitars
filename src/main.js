@@ -151,7 +151,7 @@ if (form instanceof HTMLFormElement) {
     const subject = ch
       ? `询价 — ${String(data.get('name') || '').trim()}`
       : `Inquiry — ${String(data.get('name') || '').trim()}`
-    const letter = `To: inquire@pengleiguitars.com\nSubject: ${subject}\n\n${body}`
+    const letter = `To: yuchsh1988@163.com\nSubject: ${subject}\n\n${body}`
 
     if (composed instanceof HTMLTextAreaElement) composed.value = letter
 
@@ -159,7 +159,7 @@ if (form instanceof HTMLFormElement) {
     if (mailto instanceof HTMLAnchorElement) {
       const query = [`subject=${encodeURIComponent(subject)}`]
       if (!tooLong) query.push(`body=${encodeURIComponent(body)}`)
-      mailto.href = `mailto:inquire@pengleiguitars.com?${query.join('&')}`
+      mailto.href = `mailto:yuchsh1988@163.com?${query.join('&')}`
     }
     if (warn instanceof HTMLElement) warn.hidden = !tooLong
 
