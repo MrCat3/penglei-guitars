@@ -4,7 +4,7 @@ Preview site for Peng Lei (彭磊), an independent maker of handmade steel-strin
 
 Static site, built with Vite. There is no cart, no account, no dealer list, and no backend. The inquiry form only prepares a letter in the browser.
 
-The layout follows a centered logo, a navigation row, and a photo grid. The repository has no real guitar photographs, so the homepage grid and the instrument cards use temporary placeholders. Replace those with photographs of Peng Lei's instruments. Do not treat the placeholders as finished work.
+The layout follows a centered logo, a navigation row, and a photo grid. The first D set is stored under `public/images/bodies/d/` and `public/images/details/`. Slots without a matching photograph still use placeholders. Labeling rules live in `docs/photo-labeling-rules.md`.
 
 ## Preview locally
 
@@ -79,4 +79,4 @@ The inquire form does not submit to a server. It builds a `mailto:` link and a c
 
 ## Photographs
 
-Replace the homepage drawing, and the line icons on Instruments, with photographs of real instruments before a public launch. Keep the placeholder label until those files exist, so a drawing is never read as a guitar he has finished.
+Homepage slots with a matching D photograph show that file. Remaining homepage slots, and the OM and 00 cards, stay placeholders until those photographs exist.

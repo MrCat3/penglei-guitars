@@ -299,6 +299,28 @@ html[data-lang="ch"] [data-lang="en"] { display: none !important; }
   font-size: 15px;
 }
 
+.photo-cell.has-photo {
+  margin: 0;
+  padding: 0;
+  gap: 0;
+  background: #161310;
+  overflow: hidden;
+}
+
+.photo-cell.has-photo img {
+  width: 100%;
+  height: calc(100% - 28px);
+  object-fit: contain;
+  object-position: center;
+}
+
+.photo-cell.has-photo figcaption {
+  width: 100%;
+  padding: 5px 4px 6px;
+  background: #f7f1ea;
+  color: #5c4636;
+}
+
 .page-main { padding: 28px 0 48px; }
 
 .page-head { text-align: center; margin-bottom: 22px; }
@@ -369,6 +391,20 @@ h2, .zh-title {
   background: linear-gradient(160deg, #f7f1ea, #e4d2be);
   color: #5c4636;
   font-size: 12px;
+}
+
+.model-photo.has-photo {
+  height: auto;
+  min-height: 280px;
+  padding: 8px;
+  background: #161310;
+}
+
+.model-photo.has-photo img {
+  width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  object-position: center;
 }
 
 .note { margin-top: 18px; color: var(--muted); }
