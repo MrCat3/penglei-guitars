@@ -340,30 +340,6 @@ h2, .zh-title {
   margin-bottom: 8px;
 }
 
-.section-gap { padding: 18px 0 28px; }
-.quiet-rule { border: 0; border-top: 1px solid var(--rule); }
-
-.shapes {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-  margin-top: 14px;
-}
-
-.shape-link {
-  display: block;
-  text-align: center;
-  text-decoration: none;
-  border-top: 1px solid var(--line);
-  padding-top: 8px;
-  color: var(--link);
-}
-
-.shape-en, .shape-zh {
-  font-family: var(--serif);
-  font-size: 16px;
-}
-
 .model-icon {
   width: 52px;
   height: 78px;
@@ -529,7 +505,7 @@ textarea { min-height: 8rem; resize: vertical; }
 
 @media (max-width: 800px) {
   .brand-en { font-size: 30px; }
-  .principles, .model-grid, .inquire-layout, .shapes { grid-template-columns: 1fr; }
+  .principles, .model-grid, .inquire-layout { grid-template-columns: 1fr; }
   .photo-grid { grid-template-columns: repeat(2, 1fr); }
   body::before { width: 46vw; opacity: 0.1; }
 }
