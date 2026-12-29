@@ -25,6 +25,7 @@
     <link rel="canonical" href="https://peterguitar.com/models.html" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/models.css" />
+    <link rel="stylesheet" href="/src/video-gallery.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -67,6 +68,7 @@
       <header class="models-intro">
         <h1><span data-lang="en">Custom Guitars</span><span lang="zh-Hans" data-lang="ch">手工定制吉他</span></h1>
         <p><span data-lang="en">Handmade by Peng Lei, rooted in the American steel-string guitar tradition.</span><span lang="zh-Hans" data-lang="ch">彭磊手工制作，扎根于传统美式钢弦吉他工艺。</span></p>
+        <a class="video-jump" href="#sound-demos" data-video-jump="models" hidden><span data-lang="en">Listen to the guitars</span><span lang="zh-Hans" data-lang="ch">试听吉他</span> <span aria-hidden="true">↓</span></a>
       </header>
 
       <section class="models-series models-series-traditional" aria-labelledby="traditional-title">
@@ -105,7 +107,6 @@
           </ul>
           <p class="models-size-note"><span data-lang="en">Sizes are nominal where listed; final specifications are agreed during consultation.</span><span lang="zh-Hans" data-lang="ch">所列尺寸为标称规格，实际参数以定制沟通为准。</span></p>
         </div>
-        <!-- Traditional Series video demonstrations can be added here when supplied. -->
       </section>
 
       <section class="models-section models-series models-series-hom" aria-labelledby="hom-title">
@@ -113,7 +114,12 @@
           <h2 id="hom-title">HOM Series</h2>
           <p><span data-lang="en">A Henderson-inspired construction approach, with the same commitment to traditional American guitar making.</span><span lang="zh-Hans" data-lang="ch">以 Henderson 制琴框架为灵感，同样坚持传统美式制琴理念。</span></p>
         </header>
-        <!-- Add verified HOM images, specifications and video demonstrations here when supplied. -->
+        <!-- Add verified HOM images and specifications here when supplied. -->
+      </section>
+
+      <section id="sound-demos" class="models-section video-section" aria-labelledby="sound-demos-title" data-video-section="models" hidden>
+        <h2 id="sound-demos-title"><span data-lang="en">Sound demos</span><span lang="zh-Hans" data-lang="ch">音色试听</span></h2>
+        <div class="video-grid" data-video-grid></div>
       </section>
 
       <section class="models-section models-options" aria-labelledby="models-options-title">
@@ -178,5 +184,6 @@
       </div>
     </footer>
     <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/video-gallery.js"></script>
   </body>
 </html>
