@@ -63,8 +63,10 @@ function applyLang(lang, { writeUrl = false } = {}) {
     field.setAttribute('placeholder', text)
   })
 
+  const langField = document.querySelector('#form-lang')
+  if (langField instanceof HTMLInputElement) langField.value = next
+
   syncMenuLabel()
-  refreshLetter()
 }
 
 document.querySelectorAll('[data-set-lang]').forEach((button) => {
@@ -93,70 +95,51 @@ document.addEventListener('keydown', (event) => {
 })
 
 const form = document.querySelector('#inquire-form')
-const mailto = document.querySelector('#mailto-link')
-const letterEl = document.querySelector('#letter')
+const sendButton = document.querySelector('#send-button')
+const sendStatus = document.querySelector('#send-status')
 
-function composeLetter() {
-  if (!(form instanceof HTMLFormElement)) return null
-  const data = new FormData(form)
+function setStatus(kind) {
+  if (!(sendStatus instanceof HTMLElement)) return
   const ch = currentLang() === 'ch'
-  const name = String(data.get('name') || '').trim()
-  const body = ch
-    ? [
-        `姓名: ${name}`,
-        `国家或地区: ${String(data.get('country') || '').trim()}`,
-        `感兴趣的琴型: ${String(data.get('type') || '').trim()}`,
-        `演奏方式: ${String(data.get('style') || '').trim()}`,
-        `预算区间: ${String(data.get('budget') || '').trim()}`,
-        '',
-        '留言:',
-        String(data.get('message') || '').trim(),
-      ].join('\n')
-    : [
-        `Name: ${name}`,
-        `Country: ${String(data.get('country') || '').trim()}`,
-        `Guitar type: ${String(data.get('type') || '').trim()}`,
-        `Playing style: ${String(data.get('style') || '').trim()}`,
-        `Budget range: ${String(data.get('budget') || '').trim()}`,
-        '',
-        'Message:',
-        String(data.get('message') || '').trim(),
-      ].join('\n')
-  const subject = ch ? `询价 — ${name}` : `Inquiry — ${name}`
-  return {
-    subject,
-    body,
-    letter: `To: yuchsh1988@163.com\nSubject: ${subject}\n\n${body}`,
-  }
-}
-
-function refreshLetter() {
-  const composed = composeLetter()
-  if (!composed) return
-  if (letterEl) letterEl.textContent = composed.letter
-  if (mailto instanceof HTMLAnchorElement) {
-    mailto.href = `mailto:yuchsh1988@163.com?subject=${encodeURIComponent(composed.subject)}&body=${encodeURIComponent(composed.body)}`
-  }
+  sendStatus.hidden = false
+  sendStatus.dataset.kind = kind
+  if (kind === 'sending') sendStatus.textContent = ch ? '正在发送。' : 'Sending.'
+  else if (kind === 'sent') sendStatus.textContent = ch ? '已发送。' : 'Sent.'
+  else sendStatus.textContent = ch ? '未能发送。请写信至 yuchsh1988@163.com。' : 'Could not send. Write to yuchsh1988@163.com.'
 }
 
 if (form instanceof HTMLFormElement) {
-  form.addEventListener('input', refreshLetter)
-  form.addEventListener('change', refreshLetter)
-  form.addEventListener('submit', (event) => {
+  form.addEventListener('submit', async (event) => {
     event.preventDefault()
     if (!form.reportValidity()) return
-    refreshLetter()
-    if (mailto instanceof HTMLAnchorElement) location.href = mailto.href
+
+    const langField = document.querySelector('#form-lang')
+    if (langField instanceof HTMLInputElement) langField.value = currentLang()
+
+    if (sendButton instanceof HTMLButtonElement) sendButton.disabled = true
+    setStatus('sending')
+
+    try {
+      const response = await fetch('/api/inquire', {
+        method: 'POST',
+        headers: { accept: 'application/json' },
+        body: new FormData(form),
+      })
+      const payload = await response.json().catch(() => null)
+      if (response.ok && payload?.ok) {
+        setStatus('sent')
+        form.reset()
+        const langFieldAfter = document.querySelector('#form-lang')
+        if (langFieldAfter instanceof HTMLInputElement) langFieldAfter.value = currentLang()
+      } else {
+        setStatus('failed')
+      }
+    } catch {
+      setStatus('failed')
+    } finally {
+      if (sendButton instanceof HTMLButtonElement) sendButton.disabled = false
+    }
   })
 }
-
-mailto?.addEventListener('click', (event) => {
-  if (!(form instanceof HTMLFormElement)) return
-  if (!form.reportValidity()) {
-    event.preventDefault()
-    return
-  }
-  refreshLetter()
-})
 
 applyLang(currentLang())

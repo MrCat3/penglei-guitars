@@ -20,7 +20,7 @@
     <title data-title-en="Inquire | Peter Guitar" data-title-ch="询价 | Peter Guitar">Inquire | Peter Guitar</title>
     <meta
       name="description"
-      content="Write to Peng Lei about a handmade steel-string guitar. The form prepares an email in your browser. It does not take payment or reserve an instrument."
+      content="Write to Peng Lei about a handmade steel-string guitar. The form sends a letter to the workshop. It does not take payment or reserve an instrument."
     />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -73,11 +73,20 @@
         </header>
 
         <div>
-          <form id="inquire-form" method="post" action="mailto:yuchsh1988@163.com" enctype="text/plain">
+          <form id="inquire-form" method="post" action="/api/inquire">
+            <input type="hidden" name="lang" id="form-lang" value="en" />
+            <div class="hp" aria-hidden="true">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" tabindex="-1" autocomplete="off" />
+            </div>
             <div class="fields">
               <div class="field">
                 <label for="name"><span data-lang="en">Name</span><span class="zh" lang="zh-Hans" data-lang="ch">姓名</span></label>
                 <input id="name" name="name" type="text" autocomplete="name" required maxlength="120" />
+              </div>
+              <div class="field">
+                <label for="email"><span data-lang="en">Email</span><span class="zh" lang="zh-Hans" data-lang="ch">邮箱</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required maxlength="200" />
               </div>
               <div class="field">
                 <label for="country"><span data-lang="en">Country or region</span><span class="zh" lang="zh-Hans" data-lang="ch">国家或地区</span></label>
@@ -116,17 +125,15 @@
                 <textarea id="message" name="message" required minlength="8" maxlength="4000"></textarea>
               </div>
             </div>
-            <div class="letter-panel">
-              <pre id="letter" class="letter-preview"></pre>
-            </div>
             <div class="form-actions">
-              <a class="btn btn-fill" id="mailto-link" href="mailto:yuchsh1988@163.com">
+              <button class="btn btn-fill" id="send-button" type="submit">
                 <span class="btn-text">
-                  <span class="btn-en" data-lang="en">Open in email</span>
-                  <span class="btn-zh" lang="zh-Hans" data-lang="ch">打开邮件</span>
+                  <span class="btn-en" data-lang="en">Send</span>
+                  <span class="btn-zh" lang="zh-Hans" data-lang="ch">发送</span>
                 </span>
-              </a>
+              </button>
             </div>
+            <p id="send-status" class="send-status" role="status" aria-live="polite" hidden></p>
           </form>
 
           <noscript>
