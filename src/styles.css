@@ -29,23 +29,6 @@ body {
   line-height: 1.55;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  left: 0;
-  top: 168px;
-  bottom: 0;
-  width: min(38vw, 420px);
-  pointer-events: none;
-  opacity: 0.16;
-  background:
-    radial-gradient(ellipse at 40% 30%, rgba(90, 60, 36, 0.35), transparent 62%),
-    repeating-linear-gradient(180deg, transparent 0 18px, rgba(80, 52, 32, 0.18) 18px 19px);
-  z-index: 0;
-}
-
-body > * { position: relative; z-index: 1; }
-
 h1, h2, p, figure, ol { margin: 0; }
 img, svg { display: block; max-width: 100%; }
 button, input, select, textarea { font: inherit; color: inherit; }
@@ -523,7 +506,6 @@ textarea { min-height: 8rem; resize: vertical; }
   .brand-en { font-size: 30px; }
   .model-grid, .inquire-layout { grid-template-columns: 1fr; }
   .photo-grid { grid-template-columns: repeat(2, 1fr); }
-  body::before { width: 46vw; opacity: 0.1; }
 }
 
 @media (max-width: 640px) {
