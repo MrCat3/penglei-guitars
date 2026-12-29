@@ -29,8 +29,8 @@ npm run preview
 | Path | Page |
 | --- | --- |
 | `/` | Home / 首页 |
-| `/instruments.html` | Instruments / 作品 |
-| `/available.html` | Available / 现货 |
+| `/models.html` | Models / 琴型 |
+| `/instruments.html` | Redirects to `/models.html` |
 | `/about.html` | About / 关于 |
 | `/inquire.html` | Inquire / 询价 |
 
@@ -49,8 +49,7 @@ Brand
 Navigation
 
 - Home 首页
-- Instruments 作品
-- Available 现货
+- Models 琴型
 - About 关于
 - Inquire 询价
 
@@ -60,15 +59,9 @@ Footer
 - 独立制琴。小批量手工。
 - yuchsh1988@163.com
 
-Available
-
-- Built to order. / 接单制作。
-- No guitar on this site is finished and offered for sale. / 本站没有已完工、可供出售的吉他。
-- Current wait time: To be confirmed / 待确认
-
 Buttons on the homepage
 
-- View Instruments / 查看作品
+- View Models / 查看琴型
 - Inquire / 询价
 
 ## Contact address
@@ -79,4 +72,4 @@ The inquire form does not submit to a server. It builds a `mailto:` link and a c
 
 ## Photographs
 
-The homepage grid shows a mixed set of OM, D, and 00 photographs. The Instruments cards show `02-om-front.jpg`, `02-d-front.jpg`, and `01-00-front.jpg`.
+The homepage grid shows a mixed set of OM, D, and 00 photographs. The Models cards show `02-om-front.jpg`, `02-d-front.jpg`, and `01-00-front.jpg`. Old `/instruments.html` and `/available.html` URLs redirect through `public/_redirects`.

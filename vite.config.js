@@ -16,8 +16,8 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve('index.html'),
+        models: resolve('models.html'),
         instruments: resolve('instruments.html'),
-        available: resolve('available.html'),
         about: resolve('about.html'),
         inquire: resolve('inquire.html'),
       },

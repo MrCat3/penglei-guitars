@@ -154,16 +154,23 @@ html[data-lang="ch"] [data-lang="en"] { display: none !important; }
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 28px;
-  padding: 11px 16px;
+  gap: 46px;
+  padding: 18px 20px;
 }
 
 .site-nav a {
   color: #222;
   text-decoration: none;
-  font-size: 13px;
-  font-weight: 700;
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 0.16em;
   white-space: nowrap;
+}
+
+.site-nav a .zh {
+  font-family: var(--serif-zh);
+  letter-spacing: 0.22em;
 }
 
 .site-nav a[aria-current="page"] { color: var(--link); }
@@ -528,6 +535,6 @@ textarea { min-height: 8rem; resize: vertical; }
     padding: 4px 0 10px;
   }
   body.nav-open .site-nav { display: flex; }
-  .site-nav a { padding: 10px 0; }
+  .site-nav a { padding: 12px 0; font-size: 16px; }
   .lang-switch { top: 10px; right: 10px; }
 }
