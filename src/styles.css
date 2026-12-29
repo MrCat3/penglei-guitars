@@ -196,7 +196,7 @@ html[data-lang="ch"] [data-lang="en"] { display: none !important; }
 
 .home-intro {
   width: min(760px, calc(100% - 32px));
-  margin: 28px auto 8px;
+  margin: 22px auto 0;
   text-align: center;
 }
 
@@ -230,6 +230,11 @@ html[data-lang="ch"] [data-lang="en"] { display: none !important; }
   margin-top: 16px;
 }
 
+.page-home .cta-row {
+  gap: 24px;
+  margin-top: 12px;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -248,10 +253,8 @@ html[data-lang="ch"] [data-lang="en"] { display: none !important; }
 .btn-arrow { text-decoration: none; }
 
 .photo-band {
-  margin: 22px 0 8px;
-  padding: 14px 0;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
+  margin: 18px 0 0;
+  padding: 0 0 14px;
 }
 
 .photo-grid {
