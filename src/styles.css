@@ -544,7 +544,7 @@ textarea { min-height: 8rem; resize: vertical; }
 @media (max-width: 800px) {
   .brand-en { font-size: 30px; }
   .model-grid, .inquire-layout { grid-template-columns: 1fr; }
-  .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 640px) {
@@ -579,6 +579,7 @@ textarea { min-height: 8rem; resize: vertical; }
     padding-bottom: 6px;
   }
   .page-home .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     width: calc(100% - 24px);
     gap: 6px;
   }
