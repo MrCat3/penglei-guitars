@@ -20,7 +20,7 @@
     <title data-title-en="Inquire | Peter Guitar" data-title-ch="询价 | Peter Guitar">Inquire | Peter Guitar</title>
     <meta
       name="description"
-      content="Contact independent luthier Peng Lei directly by email to discuss your custom guitar."
+      content="Write directly to independent luthier Peng Lei to discuss your custom guitar."
     />
     <link rel="canonical" href="https://peterguitar.com/inquire.html" />
     <link rel="stylesheet" href="/src/inquire.css" />
@@ -66,8 +66,32 @@
     <main id="content" class="page-main">
       <section class="inquire-intro" aria-labelledby="inquire-title">
         <h1 id="inquire-title"><span data-lang="en">Let’s talk about your guitar.</span><span lang="zh-Hans" data-lang="ch">聊聊你想要的吉他。</span></h1>
-        <p class="inquire-lead"><span data-lang="en">Email Peng Lei directly to begin a conversation about your custom build.</span><span lang="zh-Hans" data-lang="ch">直接写信给彭磊，开始沟通你的定制需求。</span></p>
-        <a class="inquire-email" href="mailto:inquire@peterguitar.com">inquire@peterguitar.com</a>
+        <p class="inquire-lead"><span data-lang="en">Write to Peng Lei to start a conversation about your custom guitar.</span><span lang="zh-Hans" data-lang="ch">给彭磊留言，开始沟通你的定制需求。</span></p>
+        <form id="inquire-form" method="post" action="/api/inquire">
+          <input type="hidden" name="lang" id="form-lang" value="en" />
+          <div class="hp" aria-hidden="true">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <div class="inquire-fields">
+            <div class="field">
+              <label for="name"><span data-lang="en">Name</span><span lang="zh-Hans" data-lang="ch">姓名</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required maxlength="120" />
+            </div>
+            <div class="field">
+              <label for="email"><span data-lang="en">Email</span><span lang="zh-Hans" data-lang="ch">邮箱</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="200" />
+            </div>
+            <div class="field inquire-message">
+              <label for="message"><span data-lang="en">Message</span><span lang="zh-Hans" data-lang="ch">留言</span></label>
+              <textarea id="message" name="message" required maxlength="4000"></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-fill" id="send-button" type="submit"><span data-lang="en">Send inquiry</span><span lang="zh-Hans" data-lang="ch">发送留言</span></button>
+          </div>
+          <p id="send-status" class="send-status" role="status" aria-live="polite" hidden></p>
+        </form>
       </section>
     </main>
 
