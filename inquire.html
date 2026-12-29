@@ -20,7 +20,7 @@
     <title data-title-en="Inquire | Peter Guitar" data-title-ch="询价 | Peter Guitar">Inquire | Peter Guitar</title>
     <meta
       name="description"
-      content="Discuss a custom Traditional or HOM Series guitar with independent luthier Peng Lei."
+      content="Contact independent luthier Peng Lei directly by email to discuss your custom guitar."
     />
     <link rel="canonical" href="https://peterguitar.com/inquire.html" />
     <link rel="stylesheet" href="/src/inquire.css" />
@@ -64,89 +64,11 @@
     </div>
 
     <main id="content" class="page-main">
-      <div class="wrap inquire-layout">
-        <header class="inquire-intro">
-          <h1><span data-lang="en">Commission a guitar.</span><span lang="zh-Hans" data-lang="ch">定制一把琴。</span></h1>
-          <p class="inquire-lead"><span data-lang="en">Begin a conversation with Peng Lei about the guitar you have in mind.</span><span lang="zh-Hans" data-lang="ch">与彭磊直接沟通，讨论你理想中的吉他。</span></p>
-          <a class="inquire-models-link" href="/models.html"><span data-lang="en">Explore the series &amp; custom options</span><span lang="zh-Hans" data-lang="ch">了解系列与定制选项</span> <span aria-hidden="true">→</span></a>
-          <div class="inquire-contact">
-            <p><span data-lang="en">Prefer to write directly?</span><span lang="zh-Hans" data-lang="ch">也可以直接来信。</span></p>
-            <a class="mail-address" href="mailto:inquire@peterguitar.com">inquire@peterguitar.com</a>
-          </div>
-        </header>
-
-        <div>
-          <form id="inquire-form" method="post" action="/api/inquire">
-            <input type="hidden" name="lang" id="form-lang" value="en" />
-            <div class="hp" aria-hidden="true">
-              <label for="company">Company</label>
-              <input id="company" name="company" type="text" tabindex="-1" autocomplete="off" />
-            </div>
-            <fieldset class="inquire-fieldset">
-              <legend><span data-lang="en">Your guitar</span><span lang="zh-Hans" data-lang="ch">你的定制需求</span></legend>
-              <div class="fields">
-                <div class="field"><label for="series"><span data-lang="en">Series</span><span lang="zh-Hans" data-lang="ch">定制系列</span></label>
-                  <select id="series" name="series">
-                    <option data-en="Not sure yet" data-ch="尚未确定">Not sure yet</option>
-                    <option data-en="Traditional Series" data-ch="Traditional 传统系列">Traditional Series</option>
-                    <option data-en="HOM Series" data-ch="HOM 系列">HOM Series</option>
-                  </select>
-                </div>
-                <div class="field"><label for="type"><span data-lang="en">Body shape</span><span lang="zh-Hans" data-lang="ch">琴型</span></label>
-                  <select id="type" name="type">
-                    <option data-en="Not sure yet" data-ch="尚未确定">Not sure yet</option>
-                    <option data-en="Dreadnought (D)" data-ch="D 型">Dreadnought (D)</option>
-                    <option data-en="Orchestra Model (OM)" data-ch="OM 型">Orchestra Model (OM)</option>
-                    <option data-en="GA" data-ch="GA 型">GA</option>
-                    <option data-en="SJ" data-ch="SJ 型">SJ</option>
-                    <option data-en="00" data-ch="00 型">00</option>
-                    <option data-en="Other — describe below" data-ch="其他，见留言">Other — describe below</option>
-                  </select>
-                </div>
-                <div class="field"><label for="style"><span data-lang="en">Playing style (optional)</span><span lang="zh-Hans" data-lang="ch">演奏方式（选填）</span></label>
-                  <input id="style" name="style" type="text" maxlength="160" placeholder="Fingerstyle, flatpicking…" data-ph-en="Fingerstyle, flatpicking…" data-ph-ch="指弹、拨片……" />
-                </div>
-                <div class="field"><label for="budget"><span data-lang="en">Budget (optional)</span><span lang="zh-Hans" data-lang="ch">预算（选填）</span></label>
-                  <input id="budget" name="budget" type="text" maxlength="160" placeholder="Amount and currency" data-ph-en="Amount and currency" data-ph-ch="金额及货币" />
-                </div>
-                <div class="field field-wide">
-                  <label for="message"><span data-lang="en">Tell us about your ideal guitar</span><span lang="zh-Hans" data-lang="ch">描述你理想中的吉他</span></label>
-                  <p class="field-hint" id="message-hint"><span data-lang="en">Share your preferred sound, tonewoods, neck or other details. It's fine if you're still exploring.</span><span lang="zh-Hans" data-lang="ch">可以描述音色偏好、木材、琴颈及其他细节，尚未确定也没关系。</span></p>
-                  <textarea id="message" name="message" required minlength="8" maxlength="4000" aria-describedby="message-hint"></textarea>
-                </div>
-              </div>
-            </fieldset>
-            <fieldset class="inquire-fieldset">
-              <legend><span data-lang="en">Contact details</span><span lang="zh-Hans" data-lang="ch">联系信息</span></legend>
-              <div class="fields">
-                <div class="field"><label for="name"><span data-lang="en">Name</span><span lang="zh-Hans" data-lang="ch">姓名</span></label>
-                  <input id="name" name="name" type="text" autocomplete="name" required maxlength="120" />
-                </div>
-                <div class="field"><label for="email"><span data-lang="en">Email</span><span lang="zh-Hans" data-lang="ch">邮箱</span></label>
-                  <input id="email" name="email" type="email" autocomplete="email" required maxlength="200" />
-                </div>
-                <div class="field field-wide"><label for="country"><span data-lang="en">Country or region</span><span lang="zh-Hans" data-lang="ch">国家或地区</span></label>
-                  <input id="country" name="country" type="text" autocomplete="country-name" required maxlength="120" />
-                </div>
-              </div>
-            </fieldset>
-            <div class="form-actions">
-              <button class="btn btn-fill" id="send-button" type="submit">
-                <span class="btn-text">
-                  <span class="btn-en" data-lang="en">Send inquiry</span>
-                  <span class="btn-zh" lang="zh-Hans" data-lang="ch">发送定制咨询</span>
-                </span>
-              </button>
-              <p class="inquire-note"><span data-lang="en">No payment or reservation is made by sending this inquiry.</span><span lang="zh-Hans" data-lang="ch">发送咨询不涉及付款或预留名额。</span></p>
-            </div>
-            <p id="send-status" class="send-status" role="status" aria-live="polite" hidden></p>
-          </form>
-
-          <noscript>
-            <p><a href="mailto:inquire@peterguitar.com">inquire@peterguitar.com</a></p>
-          </noscript>
-        </div>
-      </div>
+      <section class="inquire-intro" aria-labelledby="inquire-title">
+        <h1 id="inquire-title"><span data-lang="en">Let’s talk about your guitar.</span><span lang="zh-Hans" data-lang="ch">聊聊你想要的吉他。</span></h1>
+        <p class="inquire-lead"><span data-lang="en">Email Peng Lei directly to begin a conversation about your custom build.</span><span lang="zh-Hans" data-lang="ch">直接写信给彭磊，开始沟通你的定制需求。</span></p>
+        <a class="inquire-email" href="mailto:inquire@peterguitar.com">inquire@peterguitar.com</a>
+      </section>
     </main>
 
     <footer class="site-footer">

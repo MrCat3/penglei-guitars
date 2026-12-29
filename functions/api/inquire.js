@@ -5,7 +5,6 @@ const LIMITS = {
   name: 120,
   email: 200,
   country: 120,
-  series: 160,
   type: 160,
   style: 160,
   budget: 160,
@@ -56,13 +55,12 @@ function compose(fields) {
   const name = clip(fields.name, LIMITS.name)
   const email = clip(fields.email, LIMITS.email)
   const country = clip(fields.country, LIMITS.country)
-  const series = clip(fields.series, LIMITS.series) || (lang === 'ch' ? '尚未确定' : 'Not sure yet')
   const type = clip(fields.type, LIMITS.type)
   const style = clip(fields.style, LIMITS.style)
   const budget = clip(fields.budget, LIMITS.budget)
   const message = clip(fields.message, LIMITS.message)
 
-  if (!name || !country || !type || message.length < 8 || !isEmail(email)) {
+  if (!name || !country || !type || !style || !budget || message.length < 8 || !isEmail(email)) {
     return { error: 'invalid' }
   }
 
@@ -73,10 +71,9 @@ function compose(fields) {
           `姓名: ${name}`,
           `邮箱: ${email}`,
           `国家或地区: ${country}`,
-          `定制系列: ${series}`,
           `感兴趣的琴型: ${type}`,
-          ...(style ? [`演奏方式: ${style}`] : []),
-          ...(budget ? [`预算: ${budget}`] : []),
+          `演奏方式: ${style}`,
+          `预算区间: ${budget}`,
           '',
           '留言:',
           message,
@@ -85,10 +82,9 @@ function compose(fields) {
           `Name: ${name}`,
           `Email: ${email}`,
           `Country: ${country}`,
-          `Series: ${series}`,
-          `Body shape: ${type}`,
-          ...(style ? [`Playing style: ${style}`] : []),
-          ...(budget ? [`Budget: ${budget}`] : []),
+          `Guitar type: ${type}`,
+          `Playing style: ${style}`,
+          `Budget range: ${budget}`,
           '',
           'Message:',
           message,
