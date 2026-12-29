@@ -57,7 +57,7 @@ Footer
 
 - Independent luthier. Handmade in small numbers.
 - 独立制琴。小批量手工。
-- yuchsh1988@163.com
+- inquire@peterguitar.com
 
 Buttons on the homepage
 
@@ -66,7 +66,7 @@ Buttons on the homepage
 
 ## Contact address
 
-`yuchsh1988@163.com` is the contact address shown on the site.
+`inquire@peterguitar.com` is the contact address shown on the site. Mail sent there is intended to be forwarded later by Cloudflare Email Routing.
 
 The inquire form requires the visitor's email. Send / 发送 posts the fields to `/api/inquire`. The Pages Function sends from `noreply@peterguitar.com` to `yuchsh1988@163.com`, with Reply-To set to the visitor. Later conversation happens by email.
 

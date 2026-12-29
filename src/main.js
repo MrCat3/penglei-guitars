@@ -105,7 +105,7 @@ function setStatus(kind) {
   sendStatus.dataset.kind = kind
   if (kind === 'sending') sendStatus.textContent = ch ? '正在发送。' : 'Sending.'
   else if (kind === 'sent') sendStatus.textContent = ch ? '已发送。' : 'Sent.'
-  else sendStatus.textContent = ch ? '未能发送。请写信至 yuchsh1988@163.com。' : 'Could not send. Write to yuchsh1988@163.com.'
+  else sendStatus.textContent = ch ? '未能发送。请写信至 inquire@peterguitar.com。' : 'Could not send. Write to inquire@peterguitar.com.'
 }
 
 if (form instanceof HTMLFormElement) {
