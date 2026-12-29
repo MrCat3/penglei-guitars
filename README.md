@@ -68,7 +68,7 @@ Buttons on the homepage
 
 `yuchsh1988@163.com` is the contact address shown on the site.
 
-The inquire form does not submit to a server. It builds a `mailto:` link and a copyable letter. If the letter is very long, the mailto link omits the body so the address still opens.
+The inquire form does not submit to a server. The letter stays visible while the fields are filled, and Open in email opens the visitor's mail app addressed to `yuchsh1988@163.com`.
 
 ## Photographs
 

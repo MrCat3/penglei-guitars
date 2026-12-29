@@ -469,13 +469,21 @@ textarea { min-height: 8rem; resize: vertical; }
   margin-top: 8px;
 }
 
-.form-result {
+.letter-panel {
   margin-top: 18px;
   padding-top: 14px;
   border-top: 1px solid var(--rule);
 }
 
-.warn { margin-top: 8px; color: #7a2a22; }
+.letter-preview {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text);
+}
 
 .site-footer {
   border-top: 1px solid var(--rule);
